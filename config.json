@@ -1,0 +1,8 @@
+{
+    "mod_name": "BetterSkinGetter",
+    "display_name": "Getter（闯关球员）",
+    "version": "1.0.0",
+    "author": "CPY",
+    "description": "闯关模式专用球员 Getter：金币花费 -1（买它反而 +1 星/金币）；主动技能（Skill 键）把己方分数增加到 25 分并直接拿下关卡（若对手已到 23+ 则加到对手+2 保证净胜 2）；只在闯关模式（LevelManager.state == Stage）生效。",
+    "aux_script": ""
+}
