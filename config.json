@@ -1,8 +1,8 @@
 {
     "mod_name": "BetterSkinGetter",
     "display_name": "Getter（闯关球员）",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "author": "CPY",
-    "description": "闯关模式专用球员 Getter：金币花费 -1（买它反而 +1 星/金币）；主动技能（Skill 键）把己方分数增加到 25 分并直接拿下关卡（若对手已到 23+ 则加到对手+2 保证净胜 2）；只在闯关模式（LevelManager.state == Stage）生效。v1.0.1 兼容加固：修复 0.72.10 下 1 级（零价）出售后重启复活，保持 cost=-1 与技能语义不变。",
+    "description": "闯关模式专用球员 Getter：金币花费 -1（买它反而 +1 星/金币）；主动技能（Skill 键）把己方分数增加到 max(25, 当前局目标分/常规分/决胜分, 关卡目标分, 对手+2) 并直接拿下关卡；只在闯关模式（LevelManager.state == Stage）生效。v1.1.0 仅适配 0.73.0（不做旧版兼容）：尊重 MatchSettings 当前局目标分；保留 0.72.10 零价卖卡落盘加固与 cost=-1 语义（用户已确认保持 -1/+1 星）。",
     "aux_script": "BetterSkinGetterCompat.gd"
 }
